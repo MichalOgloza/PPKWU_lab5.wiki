@@ -2,10 +2,10 @@
 This API returns list of companies available on https://panoramafirm.pl/szukaj with vCard generation feature. 
 ## Endpoints:
 "/" - home page containing API description,<br/>
-"/find_company/[keyword]" - returns list of companies available on https://panoramafirm.pl/szukaj with vCard generation feature.</br>
+"/find_company/[keyword]" - returns list of companies available on https://panoramafirm.pl/szukaj with vCard generation feature.<br/>
 "/download/[id]" - returns vcard file for company with requested id.
 ## Example of use:
-Typing: /find_company/hydraulik will return list of companies from https://panoramafirm.pl/szukaj?k=hydraulik&l= with additional link for vcard generation.</br>
+Typing: /find_company/hydraulik will return list of companies from https://panoramafirm.pl/szukaj?k=hydraulik&l= with additional link for vcard generation.<br/>
 Example generated vCard:
 
 ```BEGIN:VCARD
